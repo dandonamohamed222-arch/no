@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- مكتبة Animate.css لإضافة تأثيرات جاهزة للحركة -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  
+  <!-- مكتبة Font Awesome لأيقونات الشبكات الاجتماعية -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- تفعيل Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- ======= أنماط CSS مخصصة ======= -->
+  <style>
+    /* === تأثير تدرج الألوان للعنوان === */
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .animate-gradient {
+      background-size: 200% 200%;
+      animation: gradient 5s ease infinite;
+    }
+
+    /* === تأثير العوم للدوائر === */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+    .animate-float {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    /* === تأثير زجاجي (Glassmorphism) للكروت === */
+    .glass {
+      background: rgba(60, 42, 35, 0.4); /* لون بني شفاف */
+      backdrop-filter: blur(12px); /* ضبابية خلف الكارت */
+    }
+
+    /* === حركة القفز البطيء للعنوان === */
+    @keyframes bounce-slow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+    .animate-bounce-slow {
+      animation: bounce-slow 2s infinite;
+    }
+  </style>
+
+  <title>About Crystals</title>
+</head>
+
+<body class="bg-orange-200 text-[#3a1f1f] font-sans transition duration-500">
+
+  <!-- ======= هيدر الموقع ======= -->
+  <header class="bg-yellow-950 border-r-orange-950 shadow-2xl backdrop-blur-md">
+    <div class="max-w-5xl mx-auto px-4 py-2 flex flex-col md:flex-row justify-between items-center">
+      
+      <!-- شعار الموقع -->
+      <div class="flex items-center justify-center mb-6">
+        <div class="text-4xl font-extrabold text-center animate-bounce-slow">
+          <!-- عنوان شعار مع تدرج لوني -->
+          <span class="bg-clip-text text-transparent bg-gradient-to-r from-amber-900 to-amber-200 font-extrabold">
+            Crystals
+          </span>
+        </div>
+      </div>
+
+      <!-- ======= القائمة الرئيسية ======= -->
+      <nav class="flex-1 flex justify-center space-x-6 text-white text-base font-serif ">
+        <a href="#" class="hover:text-yellow-300 hover:scale-110 transition transform duration-300">Home</a>
+        <a href="./THE ALL PROJECT/الكرستالات.html" class="hover:text-yellow-300 hover:scale-110 transition transform duration-300">Crystals</a>
+        <a href="./THE ALL PROJECT/about.html" class="hover:text-yellow-300 hover:scale-110 transition transform duration-300">About</a>
+        <a href="./THE ALL PROJECT/aboutme.html" class="hover:text-yellow-300 hover:scale-110 transition transform duration-300">About My</a>
+        <a href="./THE ALL PROJECT/Gallery.html" class="hover:text-yellow-300 hover:scale-110 transition transform duration-300">Gallery</a>
+
+      </nav>
+
+      <!-- زر مع تأثير دوران عند المعالجة -->
+      <button type="button" class="bg-amber-900 text-amber-100 font-semibold px-4 py-2 rounded-lg flex items-center shadow-md cursor-not-allowed opacity-80" disabled>
+        <svg class="animate-spin h-4 w-4 mr-2 text-amber-200" viewBox="0 0 24 24" fill="none">
+          <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+          <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+        </svg>
+        Processing...
+      </button>
+
+    </div>
+  </header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- ======= القسم الرئيسي / Header Section ======= -->
+  <header class="min-h-screen flex flex-col justify-center items-center text-center relative overflow-auto py-20">
+    <!-- عنوان كبير -->
+    <h1 class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-[#7c5a4b] via-[#2c160b] to-[#3a1f1f] animate-gradient">
+      CRYSTAL EXPERIENCE
+    </h1>
+    
+    <!-- وصف مختصر عن الكريستالات -->
+    <p class="text-base sm:text-lg md:text-xl lg:text-2xl max-w-xl font-thin text-orange-900 mt-6 px-4">
+      Crystal isn’t just a stone; it’s pure energy that brings calm, balance, and a touch of beauty to every moment of your day
+    </p>
+
+    <!-- دوائر عائمة زخرفية -->
+    <div class="absolute top-10 left-20 w-20 h-20 bg-[#a0674b] rounded-full opacity-40 animate-float"></div>
+    <div class="absolute bottom-20 right-32 w-32 h-32 bg-[#7c5a4b] rounded-full opacity-30 animate-float"></div>
+  </header>
+
+  <!-- ======= قسم التعريف بالكرستالات About Section ======= -->
+  <section class="py-20 flex justify-center">
+    <div class="glass p-10 rounded-3xl max-w-4xl text-center">
+      <!-- عنوان القسم -->
+      <h2 class="text-4xl font-bold mb-6 animate-float text-[#3a1f1f]">About Crystals</h2>
+      <!-- محتوى القسم -->
+      <p class="text-lg md:text-xl">
+        Crystals are natural wonders that carry energy and stories from deep within the earth. They enhance your mood, focus, and surroundings. Explore our curated collection and feel the magic.
+      </p>
+    </div>
+  </section>
+
+  <!-- ======= قسم عرض الكريستالات Gallery Section ======= -->
+  <section class="py-20 px-6">
+    <h2 class="text-4xl font-bold text-center mb-12 text-[#3a1f1f] animate-float">Our Crystals</h2>
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-8 px-6">
+
+      <!-- ========= بطاقة Crystal 1 ========= -->
+      <div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+        <div class="relative overflow-hidden rounded-xl">
+          <!-- صورة الكريستال -->
+          <div class="w-full h-64 bg-[#5b3d2e] flex justify-center items-center text-[#d9bba3] font-bold text-xl">
+            <img src="8c54bd51a778d5de4de9cd84cfe5b36f (1).jpg" >
+          </div>
+        </div>
+        <h3 class="mt-4 text-2xl font-semibold text-[#3a1f1f]">Amethyst</h3>
+        <p class="mt-2 text-[#5b3d2e]">
+          Known for its calming energy, Amethyst helps with stress relief and meditation.
+        </p>
+      </div>
+
+      <!-- ========= بطاقة Crystal 2 ========= -->
+      <div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+        <div class="relative overflow-hidden rounded-xl">
+          <div class="w-full h-64 bg-[#5b3d2e] flex justify-center items-center text-[#d9bba3] font-bold text-xl">
+            <img src="/THE ALL PROJECT/assets/image/4.jpg" >
+          </div>
+        </div>
+        <h3 class="mt-4 text-2xl font-semibold text-[#3a1f1f] animate-gradient">Rose Quartz</h3>
+        <p class="mt-2 text-[#5b3d2e]">
+          A stone of love and compassion, perfect for emotional healing and harmony.
+        </p>
+      </div>
+
+      <!-- ========= بطاقة Crystal 3 ========= -->
+      <div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+        <div class="relative overflow-hidden rounded-xl">
+          <div class="w-full h-64 bg-[#5b3d2e] flex justify-center items-center text-[#d9bba3] font-bold text-xl">
+            <img src="/THE ALL PROJECT/assets/image/5.jpg" >
+          </div>
+        </div>
+        <h3 class="mt-4 text-2xl font-semibold text-[#3a1f1f] animate-gradient">Citrine</h3>
+        <p class="mt-2 text-[#5b3d2e]">
+          Known as the stone of success, Citrine attracts abundance and prosperity.
+        </p>
+      </div>
+
+      <!-- ========= بطاقة Crystal 4 ========= -->
+      <div class="glass p-4 rounded-2xl shadow-lg transform hover:scale-105 transition duration-500">
+        <div class="relative overflow-hidden rounded-xl">
+          <div class="w-full h-64 bg-[#5b3d2e] flex justify-center items-center text-[#d9bba3] font-bold text-xl">
+            <img src="./THE ALL PROJECT/assets/image/10.jpg" >
+          </div>
+        </div>
+        <h3 class="mt-4 text-2xl font-semibold text-[#3a1f1f] animate-gradient">Clear Quartz</h3>
+        <p class="mt-2 text-[#5b3d2e]">
+          Amplifies energy and thought, enhancing clarity and spiritual growth.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======= الخط الزمني Story / Timeline Section ======= -->
+  <section class="py-20 bg-[#3a1f1f]">
+    <h2 class="text-4xl font-bold text-center mb-12 text-[#e0c9b7] animate-gradient">Crystal Journey</h2>
+    <div class="max-w-4xl mx-auto space-y-10 text-[#e0c9b7]">
+      
+      <!-- بداية مرحلة التكوين -->
+      <div class="flex items-center">
+        <div class="w-12 h-12 bg-[#c19782] rounded-full flex-shrink-0"></div>
+        <div class="ml-6">
+          <h3 class="text-2xl font-bold animate-gradient">Origins & Formation</h3>
+          <p class="mt-2">
+            Our crystals are formed deep within the earth over millennia, developing exquisite geometric patterns and natural elegance.
+          </p>
+        </div>
+      </div>
+
+      <!-- مرحلة الطاقة الفريدة -->
+      <div class="flex items-center">
+        <div class="w-12 h-12 bg-[#c19782] rounded-full flex-shrink-0"></div>
+        <div class="ml-6">
+          <h3 class="text-2xl font-bold animate-gradient">Unique Energy</h3>
+          <p class="mt-2">
+            Each crystal radiates its own energy, enhancing clarity, balance, and harmony in your life and surroundings.
+          </p>
+        </div>
+      </div>
+
+      <!-- تجربة فخمة -->
+      <div class="flex items-center">
+        <div class="w-12 h-12 bg-[#c19782] rounded-full flex-shrink-0"></div>
+        <div class="ml-6">
+          <h3 class="text-2xl font-bold animate-gradient">Luxury Experience</h3>
+          <p class="mt-2">
+            Integrate crystals into your space to create a luxurious, calming ambiance and elevate your daily lifestyle.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======= زر دعوة للتفاعل Call to Action ======= -->
+  <section class="py-20 flex justify-center">
+    <div class="glass p-10 rounded-3xl text-center max-w-2xl">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6 animate-gradient">Start Your Crystal Journey</h2>
+      <p class="mb-6">Select your favorite crystals and let the magic enhance your space.</p>
+     
+
+          <button class="bg-[#5b3d2e] hover:bg-[#7c5a4b] text-[#3a1f1f] font-bold py-3 px-8 rounded-full transition">Explore Now</button>
+      
+      
+    </div>
+  </section>
+
+  <!-- ======= Footer ======= -->
+  <footer class="bg-[#4b220bfd] text-[#f5f0e1] fixed bottom-0 left-0 w-full z-50 h-14 flex">
+    <div class="max-w-5xl mx-auto px-4 w-full flex flex-col justify-between py-1">
+
+      <!-- أيقونات التواصل الاجتماعي -->
+      <div class="flex justify-center space-x-2">
+        <a href="https://www.facebook.com/share/14UEGZstzkz/?mibextid=wwXIfr" class="hover:text-yellow-300 text-lg transition-transform transform hover:scale-110">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="#" class="hover:text-yellow-300 text-lg transition-transform transform hover:scale-110">
+          <i class="fa-brands fa-twitter"></i>
+        </a>
+        <a href="https://www.instagram.com/donia_mohame22?igsh=YWZvcjgwdnJwdWJz&utm_source=qr" class="hover:text-yellow-300 text-lg transition-transform transform hover:scale-110">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#" class="hover:text-yellow-300 text-lg transition-transform transform hover:scale-110">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </div>
+
+      <!-- نص صغير -->
+      <p class="text-center text-xs leading-none">
+        Discover the beauty and energy of crystals
+      </p>
+    </div>
+  </footer>
+
+  <!-- ======= جافاسكريبت ======= -->
+  <script>
+    // ===== إعداد درجات البني والبيج =====
+    const brownBeigeColors = ['#4b220f', '#b5885d', '#a67c52', '#8b5e3c', '#c19782'];
+
+    // ===== 1. تغيير لون العنوان الرئيسي عند النقر =====
+    const mainTitle = document.querySelector('header h1');
+    mainTitle.addEventListener('click', () => {
+      const color = brownBeigeColors[Math.floor(Math.random() * brownBeigeColors.length)];
+      mainTitle.style.transition = 'color 0.6s ease';
+      mainTitle.style.color = color;
+    });
+
+    // ===== 2. تأثير ديناميكي للزر Explore Now =====
+    const exploreBtn = document.querySelector('a button');
+    exploreBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const color = brownBeigeColors[Math.floor(Math.random() * brownBeigeColors.length)];
+      exploreBtn.style.backgroundColor = color;
+      exploreBtn.style.transition = 'background-color 0.4s ease';
+      setTimeout(() => {
+        alert("Welcome to your Crystal Journey! 🌟");
+        window.location.href = "/الكرستالات.html";
+      }, 300);
+    });
+
+    // ===== 3. تغيير شفافية الفوتر عند التمرير =====
+    const footer = document.querySelector('footer');
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      footer.style.transition = 'opacity 0.5s ease';
+      footer.style.opacity = scrollY > 100 ? '0.85' : '1';
+    });
+
+    // ===== 4. تأثير الصور بالكروت مع ألوان حدود خفيفة =====
+    const crystalImages = document.querySelectorAll('.grid img');
+    crystalImages.forEach(img => {
+      img.style.transition = 'transform 0.5s, border 0.5s ease';
+      img.addEventListener('mouseenter', () => {
+        img.style.transform = 'scale(1.12)';
+        img.style.border = '3px solid ' + brownBeigeColors[Math.floor(Math.random() * brownBeigeColors.length)];
+        img.style.borderRadius = '12px';
+      });
+      img.addEventListener('mouseleave', () => {
+        img.style.transform = 'scale(1)';
+        img.style.border = 'none';
+      });
+    });
+
+    // ===== 5. تدرج الألوان للكروت عند تحميل الصفحة =====
+    const cards = document.querySelectorAll('.glass');
+    cards.forEach(card => {
+      const color = brownBeigeColors[Math.floor(Math.random() * brownBeigeColors.length)];
+      card.style.backgroundColor = color + '99'; // شفاف جزئياً
+      card.style.transition = 'background-color 0.5s ease';
+    });
+  </script>
+
+</body>
+</html>
